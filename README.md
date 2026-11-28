@@ -6,7 +6,7 @@ Hey everyone! I am doing DSA practice daily in LeetCode and GeeksForGeeks.
 Pattern: Two Pointers
 Language: Python
 
-## Problems I completed (13)
+## Problems I completed (20)
 - Valid Palindrome
 - Two Sum
 - Two Sum II
@@ -18,6 +18,8 @@ Language: Python
 - Valid Mountain Array
 - Time Complexities
 - Running 1D Array
+- Length of last word
+- merging two sorted arrays
 - And More
 
 ## How I learn
