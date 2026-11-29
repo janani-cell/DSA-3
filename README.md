@@ -6,7 +6,7 @@ Hey everyone! I am doing DSA practice daily in LeetCode and GeeksForGeeks.
 Pattern: Two Pointers
 Language: Python
 
-## Problems I completed (20)
+## Problems I completed (21)
 - Valid Palindrome
 - Two Sum
 - Two Sum II
@@ -20,6 +20,7 @@ Language: Python
 - Running 1D Array
 - Length of last word
 - merging two sorted arrays
+- 1464
 - And More
 
 ## How I learn
