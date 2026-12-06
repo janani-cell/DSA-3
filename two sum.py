@@ -1,3 +1,12 @@
+nums = [2,7,11,15]
+for i in range(2):
+  print(i)
+
+#these is my logic i built first , time complexity is O(1) because we are performing the checking operation 2 times so time complexity is O(1). 
+
+
+
+
 class Solution:
     def twoSum(self, nums, target):
         seen={}
