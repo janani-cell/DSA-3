@@ -9,4 +9,7 @@ class Solution:
             left += 1
             right -= 1
         return True
-#we used two pointers technique method-1
+we used two pointers technique method-1
+time complexity is O(n)
+my logic:
+s=s[::-1]
