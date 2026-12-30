@@ -16,4 +16,21 @@ class Solution:
             total+=x
             result.append(total)
         return result
-#time complexity is O(n) because there is one loop and visiting each element in array and performing operation.      
+#time complexity is O(n) because there is one loop and visiting each element in array and performing operation.  
+#in two pointers:
+class Solution:
+    def twoSum(self, nums, target):
+        left = 0
+        right = len(nums) - 1
+
+        while left < right:
+            total = nums[left] + nums[right]
+
+            if total == target:
+                return [left, right]
+            elif total < target:
+                left += 1
+            else:
+                right -= 1
+
+time complexity is O(n)
